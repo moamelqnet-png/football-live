@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-pitch-night: #0a1512;
+  --color-pitch-deep: #10241d;
+  --color-pitch-line: #6f9a86;
+  --color-floodlight: #ffb300;
+  --color-pearl: #f1efe6;
+
+  --font-display: "Arial Narrow", "Helvetica Neue Condensed", Tahoma, sans-serif;
+  --font-body: "Segoe UI", Tahoma, "Geeza Pro", Arial, sans-serif;
+  --font-mono: "Consolas", "Courier New", monospace;
+}
+
+body {
+  background: var(--color-pitch-night);
+  color: var(--color-pearl);
+}
